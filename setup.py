@@ -5,7 +5,13 @@ with open("README.md", "r", encoding="utf-8") as fh:
 
 AUTHOR_NAME = 'Samit Shah'
 SRC_REPO = 'src'
-LIST_OF_REQUIREMENTS = ['streamlit'] 
+LIST_OF_REQUIREMENTS = [
+    'streamlit',
+    'pandas',
+    'numpy',
+    'scikit-learn',
+    'requests'
+]
 
 setup(
     name = SRC_REPO,
@@ -15,7 +21,7 @@ setup(
     description = 'A simple example package for movies recommendation',
     long_description = long_description,
     long_description_content_type = "text/markdown",
-    package = [SRC_REPO],
+    packages = [SRC_REPO],
     python_requires = '>=3.7',
     install_requires = LIST_OF_REQUIREMENTS,    
 )

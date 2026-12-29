@@ -1,4 +1,3 @@
-streamlit
 
-#local pakages
+#local packages
 -e .
