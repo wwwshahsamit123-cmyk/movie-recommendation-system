@@ -6,10 +6,10 @@ with open("README.md", "r", encoding="utf-8") as fh:
 AUTHOR_NAME = 'Samit Shah'
 SRC_REPO = 'src'
 LIST_OF_REQUIREMENTS = [
-    'streamlit',
-    'pandas',
-    'numpy',
-    'scikit-learn',
+    'streamlit==1.69.0',
+    'pandas==3.1.2',
+    'numpy==2.5.5',
+    'scikit-learn==1.10.0',
     'requests'
 ]
 
