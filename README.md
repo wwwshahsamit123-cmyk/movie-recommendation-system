@@ -22,20 +22,6 @@ This project recommends movies based on content similarity. It uses movie metada
 - Movie information and poster retrieval using the TMDB API
 - Interactive web interface built with Streamlit
 
-## Project Structure
-
-```text
-movie-recommendation-system/
-├── src/
-├── artifacts/        # Generated model files (not included)
-├── data/             # Dataset files (not included)
-├── app.py
-├── movie_recommendation.ipynb
-├── requirements.txt
-├── setup.py
-└── README.md
-```
-
 ## Dataset
 
 This project uses the TMDB 5000 Movies and Credits datasets.
